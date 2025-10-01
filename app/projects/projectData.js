@@ -11,7 +11,7 @@ const projectList = [
     title: "Year 3 Art Gallery Design Project",
     desc: "Construction design project involving the planning of structural layouts, earthworks, drainage and timeline of an art gallery.",
     img: "/images/Y3_ArtGallery.png",
-    content: `This project involved adapting a given architectural model, where our group of six was tasked with planning and virtually testing every aspect of the design phase. I played a key role in using Revit to design and iterate the concrete column layout, as well as carrying out calculations for retaining structures and producing quantity take-offs with detailed project costings. This was a 13-week coursework project during which I significantly improved my skills and understanding of Building Information Management. It also helped me develop the ability to coordinate effectively with my group in a shared digital environment.`,
+    content: `This project involved adapting a given architectural model, where our group of six was tasked with planning and virtually testing every aspect of the design phase. I played a key role in using Revit to design and iterate the concrete column layout, as well as carrying out calculations for retaining structures and producing quantity take-offs with detailed project costings. Alongside this, I gained experience with Eurocodes 2 and 4 which were used in the beam and column selection process. This was a 13-week coursework project during which I significantly improved my skills and understanding of Building Information Management. It also helped me develop the ability to coordinate effectively with my group in a shared digital environment.`,
   },
   {
     slug: "y2halls",
