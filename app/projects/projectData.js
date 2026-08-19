@@ -1,5 +1,12 @@
 const projectList = [
   {
+    slug: "y4structuraldesign",
+    title: "Year 4 Advanced Structural Design",
+    desc: "An advanced structural design group project that centred on an architectural and engineering solution to a set of requirements and limitations.",
+    img: "/images/Y4_StructuralDesign.png",
+    content: `As an optional module within the fourth year of my integrated master's degree, my group and I were challeneged to create an engineering solution to an extremely limitted design task. This involved designing a 12-story tower over Nottingham railway station hindered by minimal ground connection areas and maximum height restrictions, leading to the inclusion of a bent middle section; a challenging modelling and analysis obstacle to overcome. As our first advanced project combining architecture and engineering, a key learning point during this process was adapting to evolving limitations and conflicting project roadmaps. Overall, our final design was detailed and structurally interesting with complete calculations for each major element.`,
+  },
+  {
     slug: "y3bridgepractice",
     title: "Year 3 Concrete Pedestrian Bridge",
     desc: "A practical hands-on project of building a concrete footbridge as part of our Construction Practice module.",
